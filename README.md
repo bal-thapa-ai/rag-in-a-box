@@ -281,6 +281,15 @@ Max top_k           50
 ▹ Background Ingestion Jobs
 ▹ Admin Vector Explorer
 
-📄 License
 
-MIT License
+📄 License & Usage
+
+This project is provided under a commercial license.
+
+Purchasing a license grants you the right to use, modify, and deploy the
+software in your own projects and production environments.
+
+❌ Redistribution, resale, sublicensing, or public sharing of the source
+code (in part or in whole) is **not permitted**.
+
+See the LICENSE file for full terms.
