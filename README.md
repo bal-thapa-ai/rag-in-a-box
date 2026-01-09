@@ -1,6 +1,7 @@
-# 🧠 RAG API Starter (FastAPI)
+# 🧠 RAG-in-a-Box (FAST API)
 
-A production-ready **Retrieval-Augmented Generation (RAG) API starter** built with **FastAPI**, **ChromaDB**, and **OpenAI** — designed for developers who want a clean, extensible, and monetizable RAG backend.
+A production-ready **Retrieval-Augmented Generation (RAG) framework** built with **FastAPI**, **ChromaDB**, and **OpenAI**, designed to demonstrate clean architecture, extensibility, and real-world RAG system design for enterprise and SaaS use cases.
+
 
 ## Supported Capabilities
 
@@ -28,6 +29,21 @@ A production-ready **Retrieval-Augmented Generation (RAG) API starter** built wi
 
 ---
 
+## 🎯 Why RAG-in-a-Box?
+
+RAG-in-a-Box exists to provide a clear, production-oriented reference architecture for building Retrieval-Augmented Generation systems.
+
+Rather than focusing on experimental demos, this project emphasizes:
+- Clean API boundaries
+- Configurable and pluggable components
+- Deterministic behavior and error handling
+- Patterns suitable for enterprise and SaaS environments
+
+It is intended to help engineers move from traditional backend systems to AI-enabled architectures with confidence.
+
+
+---
+
 ## 🏗 Architecture Overview
 
 ```
@@ -48,12 +64,21 @@ FastAPI
 ChromaDB (.chroma/)
 ```
 
+## 🧩 Design Principles
+
+```
+- **API-first** – All functionality is exposed via clear, documented APIs
+- **Pluggable components** – Vector stores and LLM providers can be swapped with minimal changes
+- **Explicit configuration** – No hidden defaults or magic behavior
+- **Production-minded** – Focus on reliability, validation, and debuggability
+- **Extensible by design** – Intended as a foundation, not a black box
+
 ---
 
 ## 📂 Project Structure
 
 ```
-rag-api-starter/
+rag-in-a-box/
 ├── app/
 │   ├── api/
 │   │   └── routes.py
@@ -110,7 +135,7 @@ cp .env.example .env
 ### Example `.env`
 
 ```env
-APP_NAME="rag-api-starter"
+APP_NAME="rag-in-a-box"
 APP_ENV="dev"
 APP_VERSION="1.0.0"
 LOG_LEVEL="INFO"
@@ -353,15 +378,38 @@ This is picked up automatically by ChromaDB.
 
 ---
 
-## 📄 License & Usage
+## 📄 License
 
-This project is provided under a **commercial license**.
+This project is released under the **MIT License**.
 
-Purchasing a license grants you the right to use, modify, and deploy the
-software in your own projects and production environments.
+You are free to use, modify, and distribute this software in personal, educational, and commercial projects, subject to the terms of the license.
 
-**Redistribution, resale, sublicensing, or public sharing of the source
-code (in part or in whole) is not permitted.**
+See the `LICENSE` file for full details.
 
-See the `LICENSE` file for full terms.
+
+## 🔐 Security & Responsible Use
+
+This project is intended as a backend RAG framework and does not include authentication, authorization, or rate limiting by default.
+
+When deploying to production environments, consider implementing:
+
+- API authentication and access control
+- Input validation and file scanning
+- Secure handling of API keys and secrets
+- Monitoring, logging, and abuse prevention
+- Rate limiting and usage quotas
+
+### AI Guardrails & Safety
+
+For responsible AI usage, production deployments should also incorporate guardrails such as:
+
+- Prompt validation and sanitization
+- Output filtering and response constraints
+- Content moderation and policy checks
+- Context size and retrieval limits
+- Human-in-the-loop review for sensitive workflows
+
+AI-generated outputs should always be validated before being used in critical or automated decision-making systems.
+
+
 

@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     )
 
     # App
-    app_name: str = Field(default="rag-api-starter", validation_alias="APP_NAME")
+    app_name: str = Field(default="RAG-in-a-Box", validation_alias="APP_NAME")
     app_env: str = Field(default="dev", validation_alias="APP_ENV")
     app_version: str = Field(default="0.1.0", validation_alias="APP_VERSION")
     log_level: str = Field(default="INFO", validation_alias="LOG_LEVEL")
